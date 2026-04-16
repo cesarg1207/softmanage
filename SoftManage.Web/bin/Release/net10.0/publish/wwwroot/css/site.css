@@ -1,0 +1,71 @@
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Título principal */
+h1.display-4 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Tarjetas */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    /* Efecto hover elegante */
+    .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Títulos de secciones */
+    .card h3 {
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    /* Subtítulos */
+    .card h4, .card h5 {
+        font-weight: 600;
+        margin-top: 10px;
+    }
+
+/* Listas */
+ul {
+    padding-left: 20px;
+}
+
+    ul li {
+        margin-bottom: 6px;
+    }
+
+/* Separador */
+hr {
+    border-top: 2px solid #ccc;
+}
+
+/* Botones (por si agregas luego) */
+.btn-custom {
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 25px;
+    padding: 10px 20px;
+    transition: background 0.3s ease;
+}
+
+    .btn-custom:hover {
+        background-color: #084298;
+    }
+
+/* Responsive extra */
+@media (max-width: 768px) {
+    h1.display-4 {
+        font-size: 2rem;
+    }
+}

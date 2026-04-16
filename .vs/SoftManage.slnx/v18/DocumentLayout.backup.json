@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\auxil\\source\\repos\\SoftManage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFFA8B7-1F25-B1AB-749B-91D48AD4FCC7}|SoftManage.Web\\SoftManage.Web.csproj|c:\\users\\auxil\\source\\repos\\softmanage\\softmanage.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CFFA8B7-1F25-B1AB-749B-91D48AD4FCC7}|SoftManage.Web\\SoftManage.Web.csproj|solutionrelative:softmanage.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFFA8B7-1F25-B1AB-749B-91D48AD4FCC7}|SoftManage.Web\\SoftManage.Web.csproj|c:\\users\\auxil\\source\\repos\\softmanage\\softmanage.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CFFA8B7-1F25-B1AB-749B-91D48AD4FCC7}|SoftManage.Web\\SoftManage.Web.csproj|solutionrelative:softmanage.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFFA8B7-1F25-B1AB-749B-91D48AD4FCC7}|SoftManage.Web\\SoftManage.Web.csproj|c:\\users\\auxil\\source\\repos\\softmanage\\softmanage.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1CFFA8B7-1F25-B1AB-749B-91D48AD4FCC7}|SoftManage.Web\\SoftManage.Web.csproj|solutionrelative:softmanage.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\auxil\\source\\repos\\SoftManage\\SoftManage.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SoftManage.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\auxil\\source\\repos\\SoftManage\\SoftManage.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SoftManage.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T00:12:18.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\auxil\\source\\repos\\SoftManage\\SoftManage.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SoftManage.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\auxil\\source\\repos\\SoftManage\\SoftManage.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SoftManage.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-25T00:08:48.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\auxil\\source\\repos\\SoftManage\\SoftManage.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "SoftManage.Web\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\auxil\\source\\repos\\SoftManage\\SoftManage.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "SoftManage.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAJAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T23:59:01.137Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

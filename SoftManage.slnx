@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SoftManage.AppHost/SoftManage.AppHost.csproj" />
+  <Project Path="SoftManage.ServiceDefaults/SoftManage.ServiceDefaults.csproj" />
+  <Project Path="SoftManage.Web/SoftManage.Web.csproj" />
+</Solution>

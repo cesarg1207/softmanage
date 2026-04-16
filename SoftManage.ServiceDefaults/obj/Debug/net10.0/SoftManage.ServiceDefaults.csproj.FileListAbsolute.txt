@@ -1,0 +1,12 @@
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\bin\Debug\net10.0\SoftManage.ServiceDefaults.deps.json
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\bin\Debug\net10.0\SoftManage.ServiceDefaults.dll
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\bin\Debug\net10.0\SoftManage.ServiceDefaults.pdb
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.AssemblyInfo.cs
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.dll
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\refint\SoftManage.ServiceDefaults.dll
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\SoftManage.ServiceDefaults.pdb
+C:\Users\auxil\source\repos\SoftManage\SoftManage.ServiceDefaults\obj\Debug\net10.0\ref\SoftManage.ServiceDefaults.dll
